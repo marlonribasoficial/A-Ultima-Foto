@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="O título A Última foto escrito à mão na página creme de um álbum de capa lilás, com a frase: um escape room que esconde mais do que respostas. À esquerda, a polaroid do ícone do jogo, presa com fita rosa, com o rosto da moça riscado de preto. À direita, uma foto cinza trancada com um cadeado.">
+  <img src=".github/assets/banner.svg" width="100%" alt="O título A última foto escrito à mão na página creme de um álbum de capa lilás, com a frase: um escape room que esconde mais do que respostas. À esquerda, a polaroid do ícone do jogo, presa com fita rosa, com o rosto da moça riscado de preto. À direita, uma foto cinza trancada com um cadeado.">
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Resolver o puzzle destrava uma foto do álbum. Nem tudo é o que parece, e algum
 ## As fotos
 
 <p align="center">
-  <img src=".github/assets/foto-1.svg" width="49%" alt="Foto de álbum com a legenda a capa do álbum. A tela inicial: um álbum de capa lilás aberto sobre uma mesa de madeira, com o título A Última foto escrito à mão e os botões Iniciar jogo e Como jogar">
+  <img src=".github/assets/foto-1.svg" width="49%" alt="Foto de álbum com a legenda a capa do álbum. A tela inicial: um álbum de capa lilás aberto sobre uma mesa de madeira, com o título A última foto escrito à mão e os botões Iniciar jogo e Como jogar">
   <img src=".github/assets/foto-2.svg" width="49%" alt="Foto de álbum com a legenda o quarto. Uma caixa de papelão caída no chão de madeira, com um álbum rosa ao lado, e a fala: Eu... não lembrava dessa caixa">
 </p>
 <p align="center">
