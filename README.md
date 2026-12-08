@@ -81,16 +81,6 @@ Fui um dos seis integrantes do time. Montei os cenários e fiz a introdução do
   <img src=".github/assets/papel.svg" width="100%" alt="Quatro cartões. Cenários: a casa e o quarto, com luzes, tomadas, interruptores e texturas. Introdução: o despertar, o piscar de olhos e a caixa que cai. Interações: o álbum, a caixa de som e o guarda-roupa do quarto. Diálogos: as falas, as animações e a transição para a casa. Embaixo, uma faixa: e ajustes na mesa do puzzle do parabéns e nas letras.">
 </p>
 
-<!-- TODO: confirmar se a lista abaixo está completa. Ela foi montada a partir dos seus commits no repositório do jogo. -->
-
-| | O que eu fiz |
-|---|---|
-| **Cenários** | Montagem da casa e do quarto da introdução, com luzes, tomadas, interruptores e texturas. |
-| **Introdução** | Animações de acordar e de piscar, a caixa que cai e o som ambiente. |
-| **Interações** | O álbum, a caixa de som e o guarda-roupa do quarto. |
-| **Diálogos** | As falas da introdução, com animações, e a transição para a casa. |
-| **Puzzle do parabéns** | Ajustes na mesa e nas letras. |
-
 <a id="arquitetura"></a>
 <img src=".github/assets/div-05.svg" width="100%" alt="Divisor da seção 05">
 
