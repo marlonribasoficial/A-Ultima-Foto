@@ -113,7 +113,11 @@ Sexto challenge da **Apple Developer Academy**.
 
 ### Equipe
 
-[**Ana Macedo**](https://www.linkedin.com/in/ana-macedo-73a822303/) · [**Gabriella Tomoda**](https://www.linkedin.com/in/gabriella-tomoda/) · [**Isabel Cristina**](https://www.linkedin.com/in/isabel-cristina-marras-salles-03b7011b0/) · [**Isabella Brum**](https://www.linkedin.com/in/isabella-brum/) · [**Julia Reis**](https://www.linkedin.com/in/juliaoliveirareis/)
+- [**Ana Macedo**](https://www.linkedin.com/in/ana-macedo-73a822303/)
+- [**Gabriella Tomoda**](https://www.linkedin.com/in/gabriella-tomoda/)
+- [**Isabel Cristina**](https://www.linkedin.com/in/isabel-cristina-marras-salles-03b7011b0/)
+- [**Isabella Brum**](https://www.linkedin.com/in/isabella-brum/)
+- [**Julia Reis**](https://www.linkedin.com/in/juliaoliveirareis/)
 
 <details>
 <summary><b>Stack completa</b></summary>
