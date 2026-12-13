@@ -101,17 +101,7 @@ Quatro decisões técnicas:
 
 <img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
 
-## Em números
-
-<!-- TODO: confirmar a duração do challenge. As 8 semanas vêm das datas dos commits, de 17 de outubro a 11 de dezembro de 2025. -->
-
-| 8 semanas | 6 pessoas | 3 plataformas |
-|:---:|:---:|:---:|
-| <sub>de outubro a dezembro de 2025</sub> | <sub>desenvolvimento e design</sub> | <sub>macOS, Windows e Linux</sub> |
-
-Sexto challenge da **Apple Developer Academy**.
-
-### Equipe
+## Equipe
 
 - [**Ana Macedo**](https://www.linkedin.com/in/ana-macedo-73a822303/)
 - [**Gabriella Tomoda**](https://www.linkedin.com/in/gabriella-tomoda/)
